@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoreFrame Hardware — Precision PC Components &amp; Workstation Silicon</title>
+  <meta name="description" content="Discover, compare, and purchase precision computer hardware: CPUs, graphics cards, DDR5 memory, NVMe SSDs, motherboards, and ATX 3.1 power supplies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#app-main" class="skip-link">Skip to main content</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store promotions">
+    <div class="container announcement-inner">
+      <span>Free insured express shipping on orders over <strong>$199</strong></span>
+      <span class="announcement-sep" aria-hidden="true">•</span>
+      <span>Use code <code class="promo-pill">BUILD10</code> for 10% off your component order</span>
+      <span class="announcement-sep hide-sm" aria-hidden="true">•</span>
+      <span class="hide-sm">30-day verified compatibility guarantee</span>
+    </div>
+  </div>
+
+  <!-- Primary Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-top">
+      <div class="header-left">
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#/" class="brand-logo" aria-label="CoreFrame Hardware Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2.2"/>
+              <rect x="8" y="8" width="8" height="8" rx="1.5" fill="currentColor"/>
+              <path d="M9 1v2M15 1v2M9 21v2M15 21v2M1 9h2M1 15h2M21 9h2M21 15h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>COREFRAME</strong>
+            <small>HARDWARE</small>
+          </span>
+        </a>
+      </div>
+
+      <!-- Search Bar with Live Autocomplete -->
+      <div class="header-search-wrap" role="search">
+        <form id="header-search-form" class="search-form" autocomplete="off">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="header-search-input"
+            class="search-input"
+            placeholder="Search CPUs, RTX 5090, DDR5, AM5, PSU..."
+            aria-label="Search hardware components"
+            aria-autocomplete="list"
+            aria-controls="search-results-popover"
+          />
+          <button type="button" class="search-clear-btn" id="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+          <button type="submit" class="search-submit-btn" aria-label="Submit search">Search</button>
+        </form>
+        <div id="search-results-popover" class="search-popover" role="listbox" aria-label="Quick search results" hidden></div>
+      </div>
+
+      <!-- Header Utility Actions -->
+      <div class="header-actions">
+        <button type="button" class="action-pill compare-header-btn" id="open-compare-btn" aria-label="Open component comparison">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 3 21 3 21 8"></polyline>
+            <line x1="4" y1="20" x2="21" y2="3"></line>
+            <polyline points="21 16 21 21 16 21"></polyline>
+            <line x1="15" y1="15" x2="21" y2="21"></line>
+            <line x1="4" y1="4" x2="9" y2="9"></line>
+          </svg>
+          <span class="hide-sm">Compare</span>
+          <span class="badge-count" id="compare-count-badge">0</span>
+        </button>
+
+        <button type="button" class="action-pill cart-header-btn" id="open-cart-btn" aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="badge-count badge-accent" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Secondary Category Navigation Bar -->
+    <nav class="header-nav" aria-label="Primary categories">
+      <div class="container nav-scroll" id="desktop-nav-links">
+        <a href="#/" class="nav-link" data-nav="home">Home</a>
+        <a href="#/catalog" class="nav-link" data-nav="catalog">All Components</a>
+        <a href="#/catalog?cat=cpus" class="nav-link" data-nav="cpus">CPUs</a>
+        <a href="#/catalog?cat=gpus" class="nav-link" data-nav="gpus">Graphics Cards</a>
+        <a href="#/catalog?cat=memory" class="nav-link" data-nav="memory">Memory</a>
+        <a href="#/catalog?cat=storage" class="nav-link" data-nav="storage">Storage</a>
+        <a href="#/catalog?cat=motherboards" class="nav-link" data-nav="motherboards">Motherboards</a>
+        <a href="#/catalog?cat=psus" class="nav-link" data-nav="psus">Power Supplies</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <strong>Browse Categories</strong>
+      <button type="button" class="icon-btn" id="close-mobile-nav" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-list">
+      <a href="#/" class="mobile-nav-link" data-nav="home">Home</a>
+      <a href="#/catalog" class="mobile-nav-link" data-nav="catalog">All Components</a>
+      <a href="#/catalog?cat=cpus" class="mobile-nav-link" data-nav="cpus">Processors (CPUs)</a>
+      <a href="#/catalog?cat=gpus" class="mobile-nav-link" data-nav="gpus">Graphics Cards (GPUs)</a>
+      <a href="#/catalog?cat=memory" class="mobile-nav-link" data-nav="memory">DDR5 Memory (RAM)</a>
+      <a href="#/catalog?cat=storage" class="mobile-nav-link" data-nav="storage">NVMe Storage (SSDs)</a>
+      <a href="#/catalog?cat=motherboards" class="mobile-nav-link" data-nav="motherboards">Motherboards</a>
+      <a href="#/catalog?cat=psus" class="mobile-nav-link" data-nav="psus">Power Supplies (PSUs)</a>
+    </nav>
+  </aside>
+
+  <!-- Main Application View Outlet -->
+  <main id="app-main" tabindex="-1"></main>
+
+  <!-- Sticky Comparison Tray -->
+  <div class="compare-tray" id="compare-tray" hidden aria-label="Selected products for comparison">
+    <div class="container compare-tray-inner">
+      <div class="compare-tray-items" id="compare-tray-items"></div>
+      <div class="compare-tray-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="clear-compare-btn">Clear</button>
+        <button type="button" class="btn btn-primary btn-sm" id="launch-compare-btn">Compare Specs</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/" class="brand-logo footer-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2.2"/>
+              <rect x="8" y="8" width="8" height="8" rx="1.5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>COREFRAME</strong>
+            <small>HARDWARE</small>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Curated, verified PC hardware for creators, engineers, and enthusiasts. Every component ships anti-static sealed with full manufacturer warranty coverage.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Components</h3>
+        <ul class="footer-links">
+          <li><a href="#/catalog?cat=cpus">CPUs &amp; Processors</a></li>
+          <li><a href="#/catalog?cat=gpus">Graphics Cards</a></li>
+          <li><a href="#/catalog?cat=memory">DDR5 Memory</a></li>
+          <li><a href="#/catalog?cat=storage">PCIe NVMe SSDs</a></li>
+          <li><a href="#/catalog?cat=motherboards">Motherboards</a></li>
+          <li><a href="#/catalog?cat=psus">ATX 3.1 Power Supplies</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Quick Presets</h3>
+        <ul class="footer-links">
+          <li><a href="#/catalog?tag=AM5">AMD AM5 Ecosystem</a></li>
+          <li><a href="#/catalog?tag=LGA1851">Intel LGA1851 Platform</a></li>
+          <li><a href="#/catalog?tag=PCIe%205.0">PCIe 5.0 Hardware</a></li>
+          <li><a href="#/catalog?tag=ATX%203.1">ATX 3.1 Power Ready</a></li>
+          <li><a href="#/catalog?stock=true">Ready-to-Ship Inventory</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Store Guarantee</h3>
+        <ul class="footer-meta">
+          <li>Same-day dispatch before 4:00 PM EST</li>
+          <li>Free insured shipping over $199</li>
+          <li>30-day open-box compatibility return</li>
+          <li>Promo code: <code class="promo-pill">BUILD10</code> (10% off)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CoreFrame Hardware Inc. Demo storefront with realistic hardware catalog.</span>
+      <span class="mono-text">BUILD_REV 2.6.0 // STATIC_SPA</span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div>
+        <h2 id="cart-drawer-title">Shopping Cart</h2>
+        <span class="cart-subtitle" id="cart-drawer-subtitle">0 items</span>
+      </div>
+      <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <!-- Free shipping progress bar -->
+    <div class="shipping-meter" id="shipping-meter">
+      <div class="shipping-meter-text" id="shipping-meter-text"></div>
+      <div class="shipping-meter-track">
+        <div class="shipping-meter-fill" id="shipping-meter-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+
+    <div class="cart-drawer-footer" id="cart-drawer-footer" hidden>
+      <form id="promo-form" class="promo-form">
+        <input type="text" id="promo-input" class="promo-input" placeholder="Promo code (try BUILD10)" aria-label="Promo code" />
+        <button type="submit" class="btn btn-secondary btn-sm">Apply</button>
+      </form>
+      <div id="promo-feedback" class="promo-feedback" aria-live="polite"></div>
+
+      <div class="cart-totals">
+        <div class="total-row"><span>Subtotal</span><span id="cart-subtotal" class="mono-text">$0.00</span></div>
+        <div class="total-row" id="cart-discount-row" hidden><span>Discount (<span id="cart-discount-code"></span>)</span><span id="cart-discount-val" class="mono-text text-emerald">-$0.00</span></div>
+        <div class="total-row"><span>Estimated Shipping</span><span id="cart-shipping" class="mono-text">Free</span></div>
+        <div class="total-row"><span>Estimated Tax (8%)</span><span id="cart-tax" class="mono-text">$0.00</span></div>
+        <div class="total-row total-grand"><span>Total</span><span id="cart-total" class="mono-text">$0.00</span></div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="proceed-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Spec Comparison Modal -->
+  <div class="modal-backdrop" id="compare-modal-backdrop" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="compare-modal-title">Hardware Specification Comparison</h2>
+          <p class="modal-subtitle">Side-by-side technical breakdown of selected components</p>
+        </div>
+        <button type="button" class="icon-btn" id="close-compare-modal" aria-label="Close comparison modal">&times;</button>
+      </div>
+      <div class="modal-body" id="compare-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Simulation Modal -->
+  <div class="modal-backdrop" id="checkout-modal-backdrop" hidden>
+    <div class="modal modal-md" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="checkout-modal-title">Checkout</h2>
+          <p class="modal-subtitle">Simulated order placement — no real payment processed</p>
+        </div>
+        <button type="button" class="icon-btn" id="close-checkout-modal" aria-label="Close checkout modal">&times;</button>
+      </div>
+      <div class="modal-body" id="checkout-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Live Toast Container -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data/products.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
